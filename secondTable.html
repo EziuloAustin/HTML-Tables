@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.">
+  <meta name="author" content="Austin Eziulo">
+  <title>Personal Weekly Timetable |HTML Tables</title>
+</head>
+<body>
+  <main>
+    <h1>HTML Tables Mastery Project</h1>
+    <p>This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.</p>
+
+    <h2>Project Objectives</h2>
+    <ul>
+      <li>To understand HTML table structures</li>
+      <li>To practical the use of rowspan and colspan</li>
+      <li>To improve table formatting skills</li>
+      <li>To learn how to organize data professional</li>
+      <li>To build real-world table layouts using HTML</li>
+    </ul>
+
+    <h2>Tables Included in the Project</h2>
+    <ol>
+      <li><a href="index.html">Seminar Schedule Table</a></li>
+      <li><a href="secondTable.html">Personal Weekly Timetable</a></li>
+      <li><a href="thirdTable.html">Course and Office Hour Schedule</a></li>
+      <li><a href="fourthTable.html">Subject Timetable</a></li>
+      <li><a href="fifthTable.html">Product Comparison Table</a></li>
+    </ol>
+    <section id="secondTimetable">
+      <h3>Personal Weekly Timetable</h3>
+      <p>This table displays a weekly timetable containing work schedules, lecture periods, meetings, lunch breaks, and free periods. It demonstrates advanced timetable structuring and grouped schedule arrangement.</p>
+
+      <table border="1">
+        <!--The "border" attribute is outdated in modern HTML,
+       but used here because this is a pure HTML project.-->
+
+        <caption>Personal Weekly Timetable</caption>
+
+        <thead>
+          <tr>
+            <th rowspan="2" scope="row" id="category">Category</th>
+            <th rowspan="2" scope="row" id="day">Day</th>
+            <th colspan="3" scope="col" id="morning">Morning</th>
+            <th scope="col" id="lunch">Lunch</th>
+            <th colspan="4" scope="colgroup" id="afternoon">Afternoon</th>
+            <th colspan="3" scope="colgroup" id="evening">Evening</th>
+          </tr>
+
+          <tr>
+            <th scope="col" id="t9" headers="morning">9-10 am</th>
+            <th scope="col" id="t10" headers="morning">10-11 am</th>
+            <th scope="col" id="t11" headers="morning">11-12 am</th>
+            <th scope="col" id="t1" headers="lunch">1-2 pm</th>
+            <th scope="col" id="t2" headers="afternoon">2-3 pm</th>
+            <th scope="col" id="t3" headers="afternoon">3-4 pm</th>
+            <th scope="col" id="t4" headers="evening">4-5 pm</th>
+            <th scope="col" id="t5" headers="evening">5-6 pm</th>
+            <th scope="col" id="t6" headers="evening">6-7 pm</th>
+            <th scope="col" id="t7" headers="evening">7-8 pm</th>
+            <th scope="col" id="t8" headers="evening">8-9 pm</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th rowspan="2" id="work" headers="category" scope="rowgroup">Work</th>
+            <th scope="row" headers="work day" id="monday">Monday</th>
+            <td colspan="3" headers="work monday morning t9 t10 t11">Development Meeting</td>
+            <td headers="work monday lunch t1"></td>
+            <td colspan="3" headers="work monday afternoon t2 t3 t4">Client Meeting</td>
+            <td headers="work monday afternoon t5">Commute</td>
+            <td colspan="3" headers="work monday evening t6 t7 t8">Free</td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="work day" id="tuesday">Tuesday</th>
+            <td colspan="3" headers="work tuesday morning t9 t10 t11">In Office</td>
+            <td headers="work tuesday lunch t1"></td>
+            <td colspan="7" headers="work tuesday afternoon evening t2 t3 t4 t5 t6 t7 t8">In Office</td>
+          </tr>
+
+          <tr>
+            <th headers="category" id="lecture" rowspan="2" scope="rowgroup">Lecture</th>
+            <th headers="lecture" id="wednesday" scope="row">Wednesday</th>
+            <td colspan="3" headers="lecture wednesday morning t9 t10 t11">CSC205</td>
+            <td headers="lecture wednesday lunch t1"></td>
+            <td colspan="7" headers="lecture wednesday afternoon evening t2 t3 t4 t5 t6 t7 t8">Preparation</td>
+          </tr>
+
+          <tr>
+            <th headers="lecture" id="thursday" scope="row">Thursday</th>
+            <td  colspan="3" headers="lecture thursday morning t9 t10 t11">MAM200</td>
+            <td headers="lecture thursday lunch t1"></td>
+            <td colspan="3" headers="lecture thursday afternoon t2 t3 t4">Tutorials for MAM200</td>
+            <td colspan="4" headers="lecture thursday afternoon evening t5 t6 t7 t8">Free</td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="category" id="research">Research</th>
+            <th scope="row" headers="research" id="friday">Friday</th>
+            <td colspan="3" headers="research friday morning t9 t10 t11">Research</td>
+            <td headers="research friday lunch t1"></td>
+            <td colspan="7" headers="research friday afternoon evening t2 t3 t4 t5 t6 t7 t8">Research</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed and Developed by Austin Eziulo</p>
+    <p>Advanced HTML Tables Practice Project</p>
+    <p>Frontend Development Practical Work</p>
+    <p>&copy; 2026 Austin Eziulo. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

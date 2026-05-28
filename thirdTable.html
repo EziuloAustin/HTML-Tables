@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.">
+  <meta name="author" content="Austin Eziulo">
+  <title>Course and Office Hour Schedule | HTML Tables</title>
+</head>
+<body>
+  <main>
+    <h1>HTML Tables Mastery Project</h1>
+    <p>This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.</p>
+
+    <h2>Project Objectives</h2>
+    <ul>
+      <li>To understand HTML table structures</li>
+      <li>To practical the use of rowspan and colspan</li>
+      <li>To improve table formatting skills</li>
+      <li>To learn how to organize data professional</li>
+      <li>To build real-world table layouts using HTML</li>
+    </ul>
+
+    <h2>Tables Included in the Project</h2>
+    <ol>
+      <li><a href="index.html">Seminar Schedule Table</a></li>
+      <li><a href="secondTable.html">Personal Weekly Timetable</a></li>
+      <li><a href="thirdTable.html">Course and Office Hour Schedule</a></li>
+      <li><a href="fourthTable.html">Subject Timetable</a></li>
+      <li><a href="fifthTable.html">Product Comparison Table</a></li>
+    </ol>
+
+    <section id="thirdTimetable">
+      <h3>Course and Office Hour Schedule</h3>
+      <p>This table presents a lecturer's weekly course timetable and office hour schedule. The table includes lecture periods, office hours, lunch sessions, and course allocations across different days of the week.</p>
+      
+      <table border="1">
+        <!--The "border" attribute is outdated in modern HTML,
+       but used here because this is a pure HTML project.-->
+
+        <caption>Course and Office Hour Schedule</caption>
+        
+        <thead>
+          <tr>
+            <th id="time" scope="col">Time</th>
+            <th id="monday" scope="col">Monday</th>
+            <th id="tuesday" scope="col">Tuesday</th>
+            <th id="wednesday" scope="col">Wednesday</th>
+            <th id="thursday" scope="col">Thursday</th>
+            <th id="friday" scope="col">Friday</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th scope="row" headers="time" id="t8">8:00 am</th>
+            <td headers="t8 monday"></td>
+            <td headers="t8 tuesday"></td>
+            <td headers="t8 wednesday"></td>
+            <td headers="t8 thursday"></td>
+            <td rowspan="13" headers="t8 t9 t10 t11 t12 t1 t2 t3 t4 t5.3 t6.3 t7.3 t8.3 monday">No Classes</td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t9">9:00 am</th>
+            <td rowspan="2" headers="t9 t10 monday">Office Hours</td>
+            <td headers="t9 tuesday"></td>
+            <td rowspan="2" headers="t9 t10 wednesday">Office Hours</td>
+            <td headers="t9 thursday"></td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t10">10:00 am</th>
+            <td headers="t10 tuesday"></td>
+            <td headers="t10 thursday"></td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t11">11:00 am</th>
+            <td rowspan="2" headers="t11 monday">CS245A</td>
+            <td rowspan="2" headers="t11 tuesday">CS301A</td>
+            <td rowspan="2" headers="t11 wednesday">CS245A</td>
+            <td rowspan="2" headers="t11 thursday">CS301A</td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t12">12:00 pm</th>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t1">1:00 pm</th>
+            <td colspan="4" headers="t1 monday tuesday wednesday thursday">Lunch</td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t2">2:00 pm</th>
+            <td headers="t1 monday"></td>
+            <td headers="t1 tuesday"></td>
+            <td headers="t1 wednesday"></td>
+            <td headers="t1 thursday"></td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t3">3:00 pm</th>
+            <td headers="t3 monday">Office Hours</td>
+            <td headers="t3 tuesday">Office Hours</td>
+            <td headers="t3 wednesday"></td>
+            <td headers="t3 thursday">Office Hours</td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t4">4:00 pm</th>
+            <td headers="t4 monday"></td>
+            <td headers="t4 tuesday"></td>
+            <td headers="t4 wednesday"></td>
+            <td headers="t4 thursday"></td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t5.3">5:30 pm</th>
+            <td rowspan="3" headers="t5.3 t6.3 t7.3 monday">CS505A</td>
+            <td rowspan="3" headers="t5.3 t6.3 t7.3 tuesday">CS556AH1</td>
+            <td rowspan="3" headers="t5.3 t6.3 t7.3 wednesday">CS556BH2</td>
+            <td headers="t5.3 thursday"></td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t6.3">6:30 pm</th>
+            <td headers="t6.3 thursday"></td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t7.3">7:30 pm</th>
+            <td headers="t7.3 thursday"></td>
+          </tr>
+
+          <tr>
+            <th scope="row" headers="time" id="t8.3">8:30 pm</th>
+            <td headers="t8.3 monday"></td>
+            <td headers="t8.3 tuesday"></td>
+            <td headers="t8.3 wednesday"></td>
+            <td headers="t8.3 thursday"></td>
+          </tr>
+
+          <tr>
+            <td headers="time"></td>
+            <td colspan="5" headers="monday tuesday wednesday thursday friday">CS556AH1 is a first term course</td>
+          </tr>
+
+          <tr>
+            <td headers="time"></td>
+            <td colspan="5" headers="monday tuesday wednesday thursday friday">CS556BH2 is a second term course</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed and Developed by Austin Eziulo</p>
+    <p>Advanced HTML Tables Practice Project</p>
+    <p>Frontend Development Practical Work</p>
+    <p>&copy; 2026 Austin Eziulo. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

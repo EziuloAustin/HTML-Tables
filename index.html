@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.">
+  <meta name="author" content="Austin Eziulo">
+  <title>Seminar Schedule Table | HTML Tables</title>
+</head>
+<body>
+  <main>
+    <h1>HTML Tables Mastery Project</h1>
+    <p>This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.</p>
+
+    <h2>Project Objectives</h2>
+    <ul>
+      <li>To understand HTML table structures</li>
+      <li>To practical the use of rowspan and colspan</li>
+      <li>To improve table formatting skills</li>
+      <li>To learn how to organize data professional</li>
+      <li>To build real-world table layouts using HTML</li>
+    </ul>
+
+    <h2>Tables Included in the Project</h2>
+    <ol>
+      <li><a href="index.html">Seminar Schedule Table</a></li>
+      <li><a href="secondTable.html">Personal Weekly Timetable</a></li>
+      <li><a href="thirdTable.html">Course and Office Hour Schedule</a></li>
+      <li><a href="fourthTable.html">Subject Timetable</a></li>
+      <li><a href="fifthTable.html">Product Comparison Table</a></li>
+    </ol>
+
+    <section id="firstTimetable">
+      <h3>Seminar Schedule Table</h3>
+      <p>This table represents a seminar schedule containing seminar days, session starting time, ending time, and seminar topics. The table demonstrates the use of merged rows and columns for organizing seminar activities properly.</p>
+
+      <table border="1">
+        <!--The "border" attribute is outdated in modern HTML,
+       but used here because this is a pure HTML project.-->
+
+        <caption>Seminar Schedule Table</caption>
+
+        <thead>
+          <tr>
+            <th rowspan="3" scope="col" id="day">Day</th>
+            <th colspan="3" scope="colgroup" id="seminar">Seminar</th>
+          </tr>
+
+          <tr>
+            <th colspan="2" scope="colgroup" headers="seminar" id="schedule">Schedule</th>
+            <th rowspan="2" scope="col" headers="seminar" id="topic">Topic</th>
+          </tr>
+
+          <tr>
+            <th scope="col" headers="seminar schedule" id="begin">Begin</th>
+            <th scope="col" headers="seminar schedule" id="end">End</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th rowspan="2" scope="row" headers="day" id="monday">Monday</th>
+            <td rowspan="2" headers="monday seminar schedule begin">8:00 a.m.</td>
+            <td rowspan="2" headers="monday seminar schedule end">5:00 p.m.</td>
+            <td headers="monday seminar topic">Introduction to XML</td>
+          </tr>
+
+          <tr>
+            <td headers="monday seminar topic">Validity: DTD and Relax NG</td>
+          </tr>
+          
+          <tr>
+            <th rowspan="3" scope="row" headers="day" id="tuesday">Tuesday</th>
+            <td headers="tuesday seminar schedule begin">8:00 a.m.</td>
+            <td headers="tuesday seminar schedule end">11:00 a.m.</td>
+            <td rowspan="1" headers="tuesday seminar topic">XPath</td>
+          </tr>
+
+          <tr>
+            <td headers="tuesday seminar schedule begin">11:00 a.m.</td>
+            <td headers="tuesday seminar schedule end">2:00 p.m.</td>
+            <td rowspan="2" headers="tuesday seminar topic">XSL Transformations</td>
+          </tr>
+
+          <tr>
+            <td headers="tuesday seminar schedule begin">2:00 p.m.</td>
+            <td headers="tuesday seminar schedule end">5:00 p.m.</td>
+          </tr>
+
+          <tr>
+            <th headers="day" scope="row" id="wednesday">Wednesday</th>
+            <td headers="wednesday seminar schedule begin">8:00 a.m.</td>
+            <td headers="wednesday seminar schedule end">12:00 p.m.</td>
+            <td headers="wednesday seminar topic">XSL Formatting Objects</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed and Developed by Austin Eziulo</p>
+    <p>Advanced HTML Tables Practice Project</p>
+    <p>Frontend Development Practical Work</p>
+    <p>&copy; 2026 Austin Eziulo. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

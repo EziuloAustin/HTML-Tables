@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.">
+  <meta name="author" content="Austin Eziulo">
+  <title>Product Comparison Table | HTML Tables</title>
+</head>
+<body>
+  <main>
+    <h1>HTML Tables Mastery Project</h1>
+    <p>This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.</p>
+
+    <h2>Project Objectives</h2>
+    <ul>
+      <li>To understand HTML table structures</li>
+      <li>To practical the use of rowspan and colspan</li>
+      <li>To improve table formatting skills</li>
+      <li>To learn how to organize data professional</li>
+      <li>To build real-world table layouts using HTML</li>
+    </ul>
+
+    <h2>Tables Included in the Project</h2>
+    <ol>
+      <li><a href="index.html">Seminar Schedule Table</a></li>
+      <li><a href="secondTable.html">Personal Weekly Timetable</a></li>
+      <li><a href="thirdTable.html">Course and Office Hour Schedule</a></li>
+      <li><a href="fourthTable.html">Subject Timetable</a></li>
+      <li><a href="fifthTable.html">Product Comparison Table</a></li>
+    </ol>
+
+    <section id="fifthTimetable">
+      <h3>Product Comparison Table</h3>
+      <p>This table compares different products based on specifications, prices, storage capacity, and performance features. The table demonstrates professional comparison table layouts and structured data presentation.</p>
+
+      <table border="1">
+        <!--The "border" attribute is outdated in modern HTML,
+       but used here because this is a pure HTML project.-->
+
+        <caption>Product Comparison Table</caption>
+
+        <thead>
+          <tr>
+            <th scope="col" id="specification">Specification</th>
+            <th scope="col" id="prices">Prices</th>
+            <th scope="col" id="storage">Storage Capacity</th>
+            <th scope="col" id="performance">Performance</th>
+            <th scope="col" id="tag">Tag</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <th rowspan="3" scope="row" headers="specification" id="row1">Row 1</th>
+            <td headers="row1 prices">1</td>
+            <td rowspan="3" headers="row1 storage">Example</td>
+            <td rowspan="3" headers="row1 performance">Example</td>
+            <td rowspan="3" headers="row1 tag">ABCDEFGH</td>
+          </tr>
+
+          <tr>
+            <td headers="row1 prices">1</td>
+          </tr>
+
+          <tr>
+            <td headers="row1 prices">3</td>
+          </tr>
+
+          <tr>
+            <th rowspan="2" scope="row" headers="specification" id="row2">Row 2</th>
+            <td headers="row2 prices">4</td>
+            <td rowspan="2" headers="row2 storage">Example</td>
+            <td rowspan="4" headers="row2 performance">Example</td>
+            <td rowspan="4" headers="row2 tag">ABCDEFGH</td>
+          </tr>
+
+          <tr>
+            <td headers="row2 prices">5</td>
+          </tr>
+
+          <tr>
+            <th rowspan="2" scope="row" headers="specification" id="row3">Row 3</th>
+            <td headers="row3 prices">6</td>
+            <td rowspan="2" headers="row3 storage">Example</td>
+          </tr>
+
+          <tr>
+            <td headers="row3 prices">7</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed and Developed by Austin Eziulo</p>
+    <p>Advanced HTML Tables Practice Project</p>
+    <p>Frontend Development Practical Work</p>
+    <p>&copy; 2026 Austin Eziulo. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

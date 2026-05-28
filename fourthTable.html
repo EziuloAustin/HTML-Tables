@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.">
+  <meta name="author" content="Austin Eziulo">
+  <title>Subject Timetable | HTML Tables</title>
+</head>
+<body>
+  <main>
+    <h1>HTML Tables Mastery Project</h1>
+    <p>This project contains five diffrent HTML tables created to improve my understanding of HTML table structures and concepts. The project demonstrates the practical use of rows, columns, table headings, table body, table footter, rowspan, colspan, captions and proper table arrangement techniques in HTML.</p>
+
+    <h2>Project Objectives</h2>
+    <ul>
+      <li>To understand HTML table structures</li>
+      <li>To practical the use of rowspan and colspan</li>
+      <li>To improve table formatting skills</li>
+      <li>To learn how to organize data professional</li>
+      <li>To build real-world table layouts using HTML</li>
+    </ul>
+
+    <h2>Tables Included in the Project</h2>
+    <ol>
+      <li><a href="index.html">Seminar Schedule Table</a></li>
+      <li><a href="secondTable.html">Personal Weekly Timetable</a></li>
+      <li><a href="thirdTable.html">Course and Office Hour Schedule</a></li>
+      <li><a href="fourthTable.html">Subject Timetable</a></li>
+      <li><a href="fifthTable.html">Product Comparison Table</a></li>
+    </ol>
+
+    <section id="fourthTimetable">
+      <h3>Subject Timetable</h3>
+      <p>This table contains students' academic subject timetable including days, hours, lunch, and project. It is designed to demonstrate proper academic data arrangement using HTML tables.</p>
+
+      <table border="1">
+        <!--The "border" attribute is outdated in modern HTML,
+       but used here because this is a pure HTML project.-->
+
+        <caption>Subject Timetable</caption>
+
+        <thead>
+          <tr>
+            <th colspan="6" scope="colgroup" id="table">Time Table</th>
+          </tr>
+        </thead>
+        
+        <tbody>
+          <tr>
+            <th rowspan="6" scope="rowgroup" headers="table" id="hours">Hours</th>
+            <th scope="col" headers="hours table" id="mon">Mon</th>
+            <th scope="col" headers="hours table" id="tue">Tue</th>
+            <th scope="col" headers="hours table" id="wed">Wed</th>
+            <th scope="col" headers="hours table" id="thu">Thu</th>
+            <th scope="col" headers="hours table" id="fri">Fri</th>
+          </tr>
+
+          <tr>
+            <td headers="hours table mon">Science</td>
+            <td headers="hours table tue">Maths</td>
+            <td headers="hours table wed">Science</td>
+            <td headers="hours table thu">Maths</td>
+            <td headers="hours table fri">Arts</td>
+          </tr>
+
+          <tr>
+            <td headers="hours table mon">Social</td>
+            <td headers="hours table tue">History</td>
+            <td headers="hours table wed">English</td>
+            <td headers="hours table thu">Social</td>
+            <td headers="hours table fri">Sports</td>
+          </tr>
+
+          <tr>
+            <th scope="row" colspan="5" id="lunch" headers="hours table mon tue wed thu fri">LUNCH</th>
+          </tr>
+
+          <tr>
+            <td headers="hours table mon">Science</td>
+            <td headers="hours table tue">Maths</td>
+            <td headers="hours table wed">Science</td>
+            <td headers="hours table thu">Maths</td>
+            <td rowspan="2" headers="hours table fri">Project</td>
+          </tr>
+
+          <tr>
+            <td headers="hours table mon">Social</td>
+            <td headers="hours table tue">History</td>
+            <td headers="hours table wed">English</td>
+            <td headers="hours table thu">Social</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed and Developed by Austin Eziulo</p>
+    <p>Advanced HTML Tables Practice Project</p>
+    <p>Frontend Development Practical Work</p>
+    <p>&copy; 2026 Austin Eziulo. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
