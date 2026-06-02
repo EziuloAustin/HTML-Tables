@@ -1,4 +1,4 @@
-# HMTL Tables
+# HTML Tables
 This project focuses on the design and implementation of complex HTML tables using different table structures and layouts. 
 The aim of this project is to improve my understanding of HTML table elements such as rows, columns, captions, table headers, table body, table footer, rowspan, and colspan.
 
